@@ -38,4 +38,4 @@ assets/Daniela_Silveira_CV.pdf
 
 ## Antes de publicar
 
-- Criar a imagem de compartilhamento (`og:image`) quando houver o endereço final do site.
+- Imagem de compartilhamento: `assets/og.png`, gerada a partir de `linkedin/og.html` (pasta fora do site).
