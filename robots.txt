@@ -1,0 +1,5 @@
+# Buscadores e assistentes de IA podem ler todo o site
+User-agent: *
+Allow: /
+
+Sitemap: https://danisilveira.github.io/sitemap.xml

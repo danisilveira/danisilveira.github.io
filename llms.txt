@@ -1,0 +1,42 @@
+# Daniela Silveira
+
+> Analista de processos com 7 anos de experiência em gestão de processos, melhoria contínua e excelência operacional. Atua do mapeamento à solução funcionando: BPMN, Lean Six Sigma, process mining, escritório de processos, automação e IA aplicada a processos. Baseada em Florianópolis, SC, Brasil.
+
+Também pode ser encontrada como: Analista de Processos, Especialista em Processos, Analista de Melhoria Contínua, Especialista em Excelência Operacional, Consultora de Processos, Analista de Inovação, Business Process Analyst, Continuous Improvement Analyst.
+
+## Contato
+
+- Portfólio: https://danisilveira.github.io/
+- LinkedIn: https://www.linkedin.com/in/daniela-silveira99/
+- E-mail: danielasilveira_@outlook.com
+- Currículo em PDF: https://danisilveira.github.io/assets/Daniela_Silveira_CV.pdf
+
+## Experiência
+
+- SOMA Services (mai/2026 – atual) · Consultora de Inovação e Processos. Atua como ponte entre negócio, comercial e tecnologia na construção do SOMA Vision, sistema de gestão de terceirizados no setor logístico: requisitos, regras de negócio e fluxos. Automações e integrações com IA, APIs e webhooks.
+- P-Excellence (fev/2026 – mai/2026) · Consultora de Processos. Mais de 250 processos mapeados em BPMN para clientes da indústria alimentícia, do comércio exterior e de escritórios de contabilidade. Criou um sistema de coleta de SIPOC em React e Supabase e automatizou os status reports semanais com Claude (MCP), Monday e Gmail, cerca de 44 horas por mês poupadas.
+- Portobello Shop (mai/2025 – fev/2026) · Analista de Processos. Padronização de processos entre franquias, lojas próprias e CSC; digitalização do departamento pessoal; gestão de projetos do Escritório de Processos no Businessmap; painel de resultados em Tableau; agente de IA para documentação com Gemini e Google Apps Script; acompanhamento do SLA do CSC no Salesforce.
+- Unicred (2019 – 2025) · Back Office e depois Analista de Processos Jr e Pleno. Desenvolveu e conduziu o programa de melhoria contínua da área de Processos: mais de 50 workshops de Lean, mais de 200 pessoas capacitadas e mais de 50 projetos de melhoria. Estruturou os processos da DTVM Ziin (operação próxima da CVM), digitalizou compras e contratos (Simplesmente Use, Linkana e Senior), padronizou a abertura de postos e agências e a gestão de certificados digitais e implantou o Projuris. No back office, foi ponto focal de processos e líder técnica da equipe.
+
+## Competências
+
+- Processos: BPMN, AS IS / TO BE, SIPOC, cadeia de valor, Bizagi, Camunda
+- Melhoria contínua: Lean, Kaizen, PDCA, DMAIC, Ishikawa, 5 Porquês, A3
+- Process mining: UpFlux, Celonis
+- Dados: indicadores, SLA, CSAT, dashboards, Power BI, Tableau, SQL
+- Automação e IA: agentes de IA, Claude e MCP, Gemini, Google Apps Script, Python, UiPath, APIs, webhooks
+- Desenvolvimento: JavaScript, React, Supabase, PostgreSQL
+- Gestão de projetos: Azure Boards, Businessmap (Kanbanize), Jira, Monday, ClickUp, Scrum, Kanban
+
+## Formação
+
+- MBA em Gestão da Qualidade e Processos · FM2S · conclusão prevista em fev/2027
+- Gestão da Tecnologia da Informação · UNISUL · 2024
+- Lean Six Sigma Green Belt (FM2S, 2023) · ITIL Foundation v4 (2022) · CPA-20 (2020)
+- Idiomas: português nativo, inglês intermediário, espanhol intermediário
+
+## Cases no portfólio
+
+- Sistema de gestão do Escritório de Processos: dois boards kanban, um de projetos e outro de melhorias com raias por projeto (Azure Boards na Unicred, Businessmap na Portobello).
+- Painel de resultados do Escritório de Processos: melhorias entregues, horas poupadas e saving realizado e validado com a área (Power BI na Unicred, Tableau na Portobello).
+- Labs pessoais com dados fictícios: process mining a partir de um log de eventos, Comap (arquitetura de processos a partir do SIPOC) e uma calculadora de saving líquido de IA.
